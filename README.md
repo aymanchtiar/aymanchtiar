@@ -3,15 +3,26 @@
 **AI engineer · Newcastle upon Tyne, UK**  
 [LinkedIn](https://www.linkedin.com/in/ayman-chtiar-17a74926a/)
 
-I build AI agents for financial services at coeo UK. My work spans phone calls, chat and email. One question I keep coming back to is how an agent should respond when a customer interrupts, changes their mind or needs help from a person.
+I build AI systems for financial services at **coeo UK**. My work has automated customer conversations over chat and email and given customers a way to request documents, make payments and arrange repayment plans. I also build real-time voice agents and tools that help human advisers handle enquiries.
 
-## What I work on
+## How I designed a multi-agent system
 
-- **Real-time voice** — I use the OpenAI Realtime API and Agents SDK to connect conversations to backend services. I used 171 targeted tests to validate voice agent behaviour and orchestration.
-- **Retrieval-augmented generation** — I use SentenceTransformers and Qdrant to find relevant policy passages so agents can ground their answers in the right guidance.
-- **Reliability and privacy** — I build tools to recover incomplete transcripts, redact sensitive information and trace what happened during a conversation.
+A customer might call to make a payment, then interrupt to ask for a copy of a document. I designed the system so the conversation can change direction while each specialist agent stays within its remit.
 
-Before coeo, I integrated computer vision models and sensors with manufacturing equipment at Osiris Systems.
+- **Coordinate the conversation.** I connected the OpenAI Realtime API to a Python backend. An orchestration layer built with the OpenAI Agents SDK routes requests to agents for identity checks, payments and documentation. It controls which tools are available on each channel and supports handoffs to a human adviser.
+- **Ground answers in policy.** I built a retrieval-augmented generation (RAG) service with SentenceTransformers and Qdrant. It retrieves relevant policy passages so agents can use them when answering customer questions.
+- **Test and audit behaviour.** I used 171 targeted tests to validate the voice agent and how it coordinates with other agents. I also built event tracking, transcript recovery and sensitive-data redaction so teams can investigate what happened during a conversation.
+
+## Experience
+
+**Machine Learning Engineer · coeo UK · October 2024–present**  
+I take financial services workflows from design through deployment on Azure. I support multilingual conversations and multiple currencies, and troubleshoot production issues across WebSockets, APIs and containers.
+
+**Machine Learning Engineer · Osiris Systems · December 2023–October 2024**  
+I worked with manufacturing clients to translate operational requirements into automation. I built training and evaluation pipelines for computer vision models, then integrated the models and sensors with production equipment.
+
+**Machine Learning Consultant · July 2022–December 2023**  
+I worked directly with clients to define the problem, agree on a technical specification and validate the resulting model. I adapted solutions as requirements changed, wrote documentation and trained the people who would use them.
 
 ## Technical skills
 
